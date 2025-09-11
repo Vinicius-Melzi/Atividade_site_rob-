@@ -1,4 +1,25 @@
 body{
     background-color: rgba(116, 116, 116, 0.925);
     color: aliceblue;
+    text-align: center;
+}
+
+nav a{
+    margin-right: 8px;
+}
+
+nav button{
+    padding: 5px;
+    border-radius: 15px;
+    background-color: white;
+}
+
+nav button:hover{
+    background-color: rgb(150, 150, 150);
+    transform: translateY(-2px);
+}
+
+a{
+    text-decoration: none;
+    color: black;
 }
